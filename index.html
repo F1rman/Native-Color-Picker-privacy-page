@@ -87,7 +87,7 @@
     <main>
       <section class="card">
         <h1>Privacy Policy for Native Color Picker</h1>
-        <p class="meta">Updated December 12, 2026 · Versions 4.3 and 4.4</p>
+        <p class="meta">Updated December 12, 2026 · Versions 4.3 through 4.5</p>
 
         <p>
           Native Color Picker lets you pick a pixel on your screen and copy its color in
@@ -98,11 +98,26 @@
         <p>
           When you start the eyedropper and select a pixel, Chrome returns its color to the
           extension. The extension copies the color in your chosen format to your clipboard.
-          It does not read the contents of your clipboard, save screenshots, inspect web pages
-          or collect browsing history. It uses no analytics, remote code or advertising networks.
+          It does not read your clipboard, inspect page code or collect browsing history.
+          It uses no analytics, remote code or advertising networks.
+        </p>
+        <h2>Page palette and area average in version 4.5</h2>
+        <p>
+          Only when you select Page palette or Area average, Chrome provides a temporary
+          image of the visible part of the active tab. This image can include personal
+          information visible on the page. The extension analyzes pixels locally to
+          identify up to six colors or calculate the average color of a rectangle you select.
+          It never saves this image to disk, sends it anywhere or captures in the background.
         </p>
         <p>
-          In version 4.4 the welcome and help demos sample only an illustration included
+          Page palette discards the image after extracting the colors. Area average
+          keeps it in memory for the preview until you leave the tool or close the popup.
+          Only colors you choose to use or pin are retained. The CSS gradient editor
+          works locally without capturing the tab. Its settings last for the current popup.
+        </p>
+        <h2>Welcome and help</h2>
+        <p>
+          From version 4.4, the welcome and help demos sample only an illustration included
           with the extension. They leave your clipboard and saved colors unchanged.
           The popup and welcome page use your browser language, platform and current
           shortcut to show the right instructions. The extension does not save or send
@@ -134,7 +149,7 @@
             count of successful automatic eyedropper copies for reminders, and whether
             the first-use guide or hint is hidden</li>
           <li>Review reminder milestones, pending reminders and whether you opened the review link</li>
-          <li>In version 4.4, pending support reminders, whether you opened the support
+          <li>From version 4.4, pending support reminders, whether you opened the support
             link and when review or support cards appeared. For an earlier review reminder
             with no recorded date, the upgrade date starts the waiting period.</li>
         </ul>
@@ -153,21 +168,23 @@
 
         <h2>Permissions</h2>
         <p>
-          Native Color Picker requests only the <code>storage</code> permission to remember your
-          local data between sessions. It does not request permission to read or change
-          data on websites.
+          Versions 4.3 and 4.4 use only <code>storage</code> to remember your local data
+          between sessions. Version 4.5 also uses <code>activeTab</code> for temporary
+          access to a tab where you invoke the extension. It uses this access to
+          capture visible pixels for the two tools described above. It has no permanent
+          access to websites and does not inject scripts into them.
         </p>
 
         <h2>Optional reminders and links</h2>
         <p>
-          Version 4.3 can show review reminders at several copy milestones. In version 4.4
+          Version 4.3 can show review reminders at several copy milestones. From version 4.4
           you may see a review card after 10 successful automatic copies from the
           eyedropper and a support card after 50. Each card appears at most once per
           profile while the reminder records are retained, with at least 14 days between
           cards. You can dismiss either card. All tools remain free.
         </p>
         <p>
-          The More menu in version 4.4 lists two other extensions by the author, Font Picker and
+          The More menu in versions 4.4 and 4.5 lists two other extensions by the author, Font Picker and
           Scrolling Screenshot. All illustrations and product icons are bundled with the
           extension. Displaying the popup or menu makes no requests to external services.
         </p>
@@ -178,7 +195,7 @@
           from your browser and applies its own privacy policy.
         </p>
         <p>
-          In version 4.4, <strong>Buy me a coffee</strong> opens an optional checkout
+          From version 4.4, <strong>Buy me a coffee</strong> opens an optional checkout
           hosted by Stripe. If you choose to pay, you provide your information directly
           to Stripe. Stripe may share transaction details with the developer as the
           payment recipient under the <a href="https://stripe.com/privacy" rel="noreferrer">Stripe Privacy Policy</a>.
