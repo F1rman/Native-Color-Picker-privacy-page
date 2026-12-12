@@ -104,8 +104,11 @@
         <p>
           In version 4.4 the welcome and help demos sample only an illustration included
           with the extension. They leave your clipboard and saved colors unchanged.
-          The welcome page reads your platform and assigned keyboard shortcut to show
-          the right keys. Those details are not stored or sent anywhere by the extension.
+          The popup and welcome page use your browser language, platform and current
+          shortcut to show the right instructions. The extension does not save or send
+          these details. If you choose to configure a shortcut and Chrome cannot open
+          the settings page, the extension tries to copy <code>chrome://extensions/shortcuts</code>
+          to your clipboard so you can open it yourself.
         </p>
 
         <h2 id="limited-use">Limited Use</h2>
@@ -129,10 +132,11 @@
           <li>Theme and automatic copy format preferences</li>
           <li>The total number of successful copies displayed in the popup, a separate
             count of successful automatic eyedropper copies for reminders, and whether
-            you have completed the first-use guide</li>
-          <li>Review reminder milestones and whether you opened the review link</li>
-          <li>In version 4.4, pending review or support cards, their display times and
-            whether you opened the support link. These records prevent repeat prompts.</li>
+            the first-use guide or hint is hidden</li>
+          <li>Review reminder milestones, pending reminders and whether you opened the review link</li>
+          <li>In version 4.4, pending support reminders, whether you opened the support
+            link and when review or support cards appeared. For an earlier review reminder
+            with no recorded date, the upgrade date starts the waiting period.</li>
         </ul>
         <p>
           The extension retains these records in your Chrome profile between sessions.
