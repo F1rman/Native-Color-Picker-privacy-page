@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Color Picker - Eyedropper Tool Privacy Policy</title>
+    <title>Native Color Picker Privacy Policy</title>
     <style>
       :root {
         color-scheme: light;
@@ -74,65 +74,117 @@
 
       a {
         color: var(--accent);
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 540px) {
+        main { padding: 14px; }
+        .card { padding: 20px; }
+        h1 { font-size: 1.65rem; }
       }
     </style>
   </head>
   <body>
     <main>
       <section class="card">
-        <h1>Privacy Policy for Color Picker - Eyedropper Tool</h1>
-        <p class="meta">Effective date: October 12, 2026</p>
+        <h1>Privacy Policy for Native Color Picker</h1>
+        <p class="meta">Updated December 12, 2026 · Versions 4.3 and 4.4</p>
 
         <p>
-          Color Picker - Eyedropper Tool is a Chrome extension that lets users pick a color
-          from the screen and copy it in color formats such as HEX, RGB, and HSL.
+          Native Color Picker lets you pick a pixel on your screen and copy its color in
+          HEX, RGB, or HSL. You can use every color tool without an account.
         </p>
 
-        <h2>Information Collection</h2>
+        <h2>What the extension processes</h2>
         <p>
-          Color Picker - Eyedropper Tool does not collect, transmit, sell, or share personal
-          information. The extension does not use analytics, tracking scripts, remote code,
-          advertising, or third-party data brokers.
+          When you start the eyedropper and select a pixel, Chrome returns its color to the
+          extension. The extension copies the color in your chosen format to your clipboard.
+          It does not read the contents of your clipboard, save screenshots, inspect web pages
+          or collect browsing history. It uses no analytics, remote code or advertising networks.
+        </p>
+        <p>
+          In version 4.4 the welcome and help demos sample only an illustration included
+          with the extension. They leave your clipboard and saved colors unchanged.
+          The welcome page reads your platform and assigned keyboard shortcut to show
+          the right keys. Those details are not stored or sent anywhere by the extension.
         </p>
 
-        <h2>Local Storage</h2>
+        <h2 id="limited-use">Limited Use</h2>
         <p>
-          The extension uses Chrome local storage only to support its core functionality. It may
-          store the following data on the user's device:
+          Native Color Picker complies with the
+          <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" rel="noreferrer">Chrome Web Store User Data Policy, including its Limited Use requirements</a>.
+          The extension uses data on your device to provide its color tools, remember
+          your choices and limit reminders. It does not sell user data, use it for
+          personalized advertising or send your colors, palettes, preferences or usage
+          records to the developer or third parties.
+        </p>
+
+        <h2>What stays on your device</h2>
+        <p>
+          The extension saves the following information in your current Chrome profile.
         </p>
         <ul>
           <li>The most recently picked color</li>
           <li>Pinned colors saved by the user</li>
           <li>Recent color history saved by the user</li>
           <li>Theme and automatic copy format preferences</li>
-          <li>Successful copy counts, quick-start completion, and review reminder milestones</li>
+          <li>The total number of successful copies displayed in the popup, a separate
+            count of successful automatic eyedropper copies for reminders, and whether
+            you have completed the first-use guide</li>
+          <li>Review reminder milestones and whether you opened the review link</li>
+          <li>In version 4.4, pending review or support cards, their display times and
+            whether you opened the support link. These records prevent repeat prompts.</li>
         </ul>
         <p>
-          This data stays on the user's device and is not sent to the developer or any external
-          service.
+          The extension retains these records in your Chrome profile between sessions.
+          Clearing recent colors leaves the current color, pins, preferences, counters
+          and reminder settings intact. You can unpin colors individually. Removing
+          the extension clears its local storage. Files you exported and items you copied
+          to the clipboard are separate from extension storage.
         </p>
         <p>
-          Manual color values and contrast comparisons are processed locally. Importing a
-          palette reads only the JSON file selected by the user; it does not upload that file.
-          Exporting a palette downloads a JSON or CSS file to the user's device.
+          Manual color entry and contrast checks run locally. When you import a palette, the
+          extension reads only the JSON file you choose. It never uploads that file. Exporting
+          a palette saves a JSON or CSS file on your device.
         </p>
 
         <h2>Permissions</h2>
         <p>
-          Color Picker - Eyedropper Tool requests the <code>storage</code> permission only to save
-          colors, color history, preferences, and usage milestones locally so the extension can
-          remember them between sessions. It does not request access to website contents.
+          Native Color Picker requests only the <code>storage</code> permission to remember your
+          local data between sessions. It does not request permission to read or change
+          data on websites.
         </p>
 
-        <h2>Third-Party Services</h2>
+        <h2>Optional reminders and links</h2>
         <p>
-          Color Picker - Eyedropper Tool does not use third-party analytics, advertising, or
-          external servers to process user data.
+          Version 4.3 can show review reminders at several copy milestones. In version 4.4
+          you may see a review card after 10 successful automatic copies from the
+          eyedropper and a support card after 50. Each card appears at most once per
+          profile while the reminder records are retained, with at least 14 days between
+          cards. You can dismiss either card. All tools remain free.
+        </p>
+        <p>
+          The More menu in version 4.4 lists two other extensions by the author, Font Picker and
+          Scrolling Screenshot. All illustrations and product icons are bundled with the
+          extension. Displaying the popup or menu makes no requests to external services.
+        </p>
+        <p>
+          The extension opens the Chrome Web Store, the author's portfolio or a Stripe
+          payment page only when you choose a link. The links contain no saved colors,
+          history or usage records. The destination receives a normal web request
+          from your browser and applies its own privacy policy.
+        </p>
+        <p>
+          In version 4.4, <strong>Buy me a coffee</strong> opens an optional checkout
+          hosted by Stripe. If you choose to pay, you provide your information directly
+          to Stripe. Stripe may share transaction details with the developer as the
+          payment recipient under the <a href="https://stripe.com/privacy" rel="noreferrer">Stripe Privacy Policy</a>.
+          The extension itself never receives payment details or confirmation of a payment
+          or review.
         </p>
 
         <h2>Children's Privacy</h2>
         <p>
-          Color Picker - Eyedropper Tool is not directed to children and does not knowingly
+          Native Color Picker is not directed to children and does not knowingly
           collect personal information from children.
         </p>
 
@@ -144,8 +196,8 @@
 
         <h2>Contact</h2>
         <p>
-          If you have questions about this privacy policy, contact:
-          <a href="mailto:ihorkharchyshyn@gmail.com">ihorkharchyshyn@gmail.com</a>
+          For questions about this privacy policy, contact
+          <a href="mailto:ihorkharchyshyn@gmail.com">ihorkharchyshyn@gmail.com</a>.
         </p>
       </section>
     </main>
